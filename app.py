@@ -32,3 +32,13 @@ client = init_client()
 from app_tab1 import render_story_tab
 with tab1:
     render_story_tab(client)
+
+# Render marketing campaign tab
+from app_tab2 import render_mktg_campaign_tab
+with tab2:
+    render_mktg_campaign_tab(client)
+
+# Render video playground tab
+from app_tab3 import render_video_playground_tab
+with tab3:
+    render_video_playground_tab(client) 
