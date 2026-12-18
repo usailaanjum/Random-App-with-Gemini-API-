@@ -19,7 +19,7 @@ def init_client():
     location="global",
     http_options=HttpOptions(api_version="v1"),
     )
-return client 
+    return client 
 
 # Initialize the app UI and gemini client
 st.header("Gemini API in Agent Platform", divider= "rainbow") 
