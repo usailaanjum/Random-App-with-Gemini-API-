@@ -40,6 +40,9 @@ def generate_prompt():
 def render_story_tab (client: genai.Client):
     st.subheader("Generate a story")
 
+    #The generate_prompt function generates the text prompt that is supplied to the Gemini API.
+    #The function also returns a temperature value based on the selected creativity level of the story. Thishis value is supplied as the temperature configuration parameter to the model,
+    #which controls the randomness of the model's predictions.
     temperature, prompt = generate_prompt()
 
     config = types.GenerateContentConfig(
