@@ -42,3 +42,8 @@ with tab2:
 from app_tab3 import render_video_playground_tab
 with tab3:
     render_video_playground_tab(client) 
+
+# Render image playground tab
+from app_tab4 import render_image_playground_tab
+with tab4:
+    render_image_playground_tab(client)
